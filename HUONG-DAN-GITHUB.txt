@@ -1,0 +1,39 @@
+HƯỚNG DẪN ĐƯA WEBSITE CÔ CHINH TIẾNG ANH LÊN GITHUB PAGES
+
+BƯỚC 1 — TẠO TÀI KHOẢN
+Mở github.com và đăng ký tài khoản.
+Ví dụ tên tài khoản: cochinhtienganh
+
+BƯỚC 2 — TẠO REPOSITORY
+Bấm dấu + ở góc phải → New repository.
+Repository name phải là: TEN-TAI-KHOAN.github.io
+Ví dụ: cochinhtienganh.github.io
+Chọn Public → Create repository.
+
+BƯỚC 3 — TẢI FILE LÊN
+Trong repository, chọn Add file → Upload files.
+Mở gói ZIP này sau khi giải nén.
+Kéo TẤT CẢ các mục sau lên GitHub:
+- index.html
+- thư mục assets
+- .nojekyll
+- README.md
+
+Không tải nguyên file ZIP lên thay cho các file đã giải nén.
+
+BƯỚC 4 — LƯU FILE
+Kéo xuống dưới → Commit changes.
+
+BƯỚC 5 — BẬT GITHUB PAGES
+Vào Settings → Pages.
+Source: Deploy from a branch.
+Branch: main.
+Folder: /(root).
+Bấm Save.
+
+BƯỚC 6 — MỞ WEBSITE
+Địa chỉ: https://TEN-TAI-KHOAN.github.io
+Đợi vài phút nếu trang chưa xuất hiện ngay.
+
+BƯỚC 7 — CẬP NHẬT WEBSITE
+Mỗi lần sửa, tải đè index.html hoặc các file trong assets rồi Commit changes.
